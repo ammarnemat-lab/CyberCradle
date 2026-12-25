@@ -78,6 +78,16 @@ section{padding:5.5rem 0;}
 .status{margin:0 1.3rem 1.3rem;padding:.85rem 1rem;border-radius:12px;background:rgba(255,255,255,.05);font-size:.9rem;color:var(--soft);}
 .status.hot{background:rgba(10,191,191,.16);color:var(--white);}
 .fine{font-size:.85rem;color:var(--muted);margin-top:1.2rem;}
+/* sales */
+.story p{color:var(--soft);font-size:1.08rem;margin-bottom:1.1rem;}.story strong{color:var(--white);}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem;}
+.inputs{display:grid;gap:1.1rem;}
+.result{background:var(--panel);border:1px solid rgba(10,191,191,.4);border-radius:18px;padding:2rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.8rem;color:var(--soft);}
+.big{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:800;color:var(--bright);line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere;}
+.result .btn{margin-top:.8rem;}
+.faq{background:#151a33;border-block:1px solid var(--line);}
+details{border-bottom:1px solid var(--line);padding:1.1rem 0;}details:first-child{padding-top:0;}details:last-child{border:0;}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;}details p{color:var(--muted);margin-top:.6rem;}
 /* offer */
 .offer{display:grid;grid-template-columns:1fr 1.25fr;gap:4rem;}
 .offer ul{list-style:none;}
@@ -109,7 +119,7 @@ footer a{margin-inline-start:1.3rem;text-decoration:none;}footer a:hover{color:v
 @media(max-width:860px){
  .links a:not(.btn){display:none;}
  section{padding:4rem 0;}.hero{padding:3.5rem 0;}
- .demo,.offer,#contact .wrap,.proof .wrap,.steps{grid-template-columns:minmax(0,1fr);}
+ .demo,.calc,.offer,#contact .wrap,.proof .wrap,.steps{grid-template-columns:minmax(0,1fr);}
  .offer,#contact .wrap,.proof .wrap{gap:2rem;}
  .proof img{max-width:150px;}.log{height:360px;}
 }
@@ -120,15 +130,20 @@ footer a{margin-inline-start:1.3rem;text-decoration:none;}footer a:hover{color:v
 <body>
 <nav><div class="wrap">
   <a class="logo" href="../#/home"><i></i>CyberCradle</a>
-  <div class="links"><a href="#demo">Demo</a><a href="#offer">What you get</a><a href="../#/about-us">About us</a><a class="btn small" href="#contact">Let's talk</a></div>
+  <div class="links"><a href="#demo">Demo</a><a href="#roi">Your return</a><a href="#offer">What you get</a><a href="../#/about-us">About us</a><a class="btn small" href="#contact">Let's talk</a></div>
 </div></nav>
 
 <main>
 <header class="hero"><div class="wrap">
-  <h1>Every property enquiry answered, in Arabic and English</h1>
-  <p class="lead">We build AI assistants for real estate companies in the Gulf. Yours answers buyers on your website and WhatsApp, day and night, and passes the serious ones to your agents.</p>
-  <div class="actions"><a class="btn" href="#demo">Try the demo</a><a class="btn ghost" href="#contact">Talk to us</a></div>
+  <h1>Stop losing property buyers to slow replies</h1>
+  <p class="lead">You already pay to bring buyers in. Our AI assistant answers each one in Arabic or English, on your website and WhatsApp, day and night. Your agents get the serious ones, ready to talk.</p>
+  <div class="actions"><a class="btn" href="#roi">Calculate your return</a><a class="btn ghost" href="#demo">Try the demo</a></div>
 </div></header>
+
+<section><div class="wrap offer">
+  <div><h2>It's 11 at night. A buyer writes to you.</h2></div>
+  <div class="story"><p>They like one of your apartments. They want to know the price, whether they can buy from abroad, and when they can see it.</p><p>If nobody replies until morning, they have all night to write to other agencies. You paid for that enquiry, and someone else may get the commission.</p><p><strong>With an assistant, the buyer gets an answer straight away.</strong> By the time your agent starts work, the budget, area and viewing request are waiting.</p></div>
+</div></section>
 
 <section id="demo"><div class="wrap">
   <div class="demo-head">
@@ -150,13 +165,32 @@ footer a{margin-inline-start:1.3rem;text-decoration:none;}footer a:hover{color:v
   <p class="fine">This is a scripted sample. The company, buyer and listings are invented. Your assistant would answer from your own listings and rules.</p>
 </div></section>
 
+<section id="roi"><div class="wrap">
+  <h2>What are slow replies costing you?</h2><p class="lead">Use your own numbers. The starting figures are only an example.</p>
+  <div class="calc">
+    <div class="inputs">
+      <label>Enquiries you get per month<input id="r1" type="number" inputmode="decimal" min="0" value="200"></label>
+      <label>Share answered late or never (%)<input id="r2" type="number" inputmode="decimal" min="0" max="100" value="25"></label>
+      <label>Share of those you could still turn into a sale (%)<input id="r3" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="1"></label>
+      <label>Your average commission per sale (AED)<input id="r4" type="number" inputmode="decimal" min="0" value="30000"></label>
+    </div>
+    <div class="result" aria-live="polite">
+      <p>Commission you could win back per year</p>
+      <p class="big" id="rYear"></p>
+      <p id="rText"></p>
+      <a class="btn" href="#contact">Discuss my numbers</a>
+    </div>
+  </div>
+  <p class="fine">This is an estimate from the figures you enter, before the cost of the project. It is not a promise of results.</p>
+</div></section>
+
 <section id="offer"><div class="wrap offer">
-  <div><h2>What you get</h2><p class="lead">One assistant, built around how your team already works.</p></div>
+  <div><h2>What you get</h2><p class="lead">More from the enquiries you already pay for, without asking your team to work nights.</p></div>
   <ul>
     <li><h3>Answers from your own listings</h3><p>It uses your property data and documents. When it doesn't know something, it says so and brings in a person.</p></li>
     <li><h3>Arabic and English</h3><p>Buyers write in the language they prefer, and your agents get a clear summary.</p></li>
     <li><h3>Website and WhatsApp</h3><p>One assistant for both, so buyers can use the channel they already like.</p></li>
-    <li><h3>Better-prepared agents</h3><p>Budget, area, timing and viewing requests are collected before your agent picks up the conversation, and can go into your CRM.</p></li>
+    <li><h3>Agents who spend their time selling</h3><p>Budget, area, timing and viewing requests are collected before your agent picks up the conversation, and can go into your CRM.</p></li>
   </ul>
 </div></section>
 
@@ -169,21 +203,32 @@ footer a{margin-inline-start:1.3rem;text-decoration:none;}footer a:hover{color:v
   <h2>How we start</h2>
   <ol class="steps">
     <li><h3>A short call</h3><p>You show us how enquiries reach you today and where they get lost.</p></li>
-    <li><h3>A clear scope and price</h3><p>You see what we will build and what it costs before any work begins.</p></li>
+    <li><h3>A clear scope and price</h3><p>We put the price next to your expected return. If the numbers don't work for you, we'll tell you.</p></li>
     <li><h3>Build, test, improve</h3><p>You test early versions with your own listings. After launch we keep improving it, or hand it over to your team.</p></li>
   </ol>
   <p class="also">Need more than an assistant? We also build websites, and help companies get found through <a href="../#/seo">SEO</a> and <a href="../#/geo">AI search visibility</a>.</p>
 </div></section>
 
+<section class="faq"><div class="wrap offer">
+  <div><h2>What you're probably asking</h2></div>
+  <div>
+    <details open><summary>What does it cost?</summary><p>It depends on your listings, your channels and the systems we connect. You get a price before any work begins. You pay half when you accept and half after delivery.</p></details>
+    <details><summary>Will it replace my agents?</summary><p>No. It handles first questions and collects details. Viewings, negotiation and closing stay with your people.</p></details>
+    <details><summary>What if it gives a wrong answer?</summary><p>No AI is perfect. We limit it to your own listings and rules, test it with you before launch, and have it hand over to a person when it isn't sure.</p></details>
+    <details><summary>Who owns it?</summary><p>You do. Once the project is fully paid, it belongs to your company.</p></details>
+    <details><summary>You're in Berlin. Does that work?</summary><p>Yes, we work remotely. You talk directly to the people who build your assistant, not to an account manager.</p></details>
+  </div>
+</div></section>
+
 <section id="contact"><div class="wrap">
-  <div><h2>Tell us about your company</h2><p class="lead">We are based in Berlin and work remotely. This offer is for companies in the UAE, Saudi Arabia, Qatar, Oman and Bahrain. You can also write to <a href="mailto:info@cybercradle.de" style="color:var(--bright)">info@cybercradle.de</a>.</p></div>
+  <div><h2>Let's see if it pays off for you</h2><p class="lead">Tell us roughly how many enquiries you get and how you answer them today. We'll go through the numbers with you. We are based in Berlin and work remotely. This offer is for companies in the UAE, Saudi Arabia, Qatar, Oman and Bahrain. You can also write to <a href="mailto:info@cybercradle.de" style="color:var(--bright)">info@cybercradle.de</a>.</p></div>
   <form id="form" action="https://formspree.io/f/xwvngddd" method="POST">
     <input type="hidden" name="source" value="Gulf page">
     <label>Name<input name="name" autocomplete="name" required></label>
     <label>Email<input type="email" name="email" autocomplete="email" required></label>
     <label>Company<input name="company" autocomplete="organization"></label>
     <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel" placeholder="+971 ..."></label>
-    <label class="full">Message<textarea name="message" required placeholder="How do buyers contact you today?"></textarea></label>
+    <label class="full">Message<textarea name="message" required placeholder="Example: about 200 enquiries a month, mostly on WhatsApp"></textarea></label>
     <p class="fine full" style="margin:0">We use your details only to answer your request. See our <a href="../#/privacy">Privacy Policy</a>.</p>
     <div class="full"><button class="btn" type="submit">Send message</button></div>
     <p class="full" id="formMsg" role="status"></p>
@@ -226,6 +271,9 @@ function start(l){lang=l;lead={};run++;const t=T[l];$('demoBox').dir=t.dir;$('de
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));}
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{start(b.dataset.lang);});
 start('en');
+function roi(){const v=(id,max)=>Math.min(Math.max(parseFloat($(id).value)||0,0),max),n=v('r1',1e6),late=n*v('r2',100)/100,sales=late*v('r3',100)/100*12,f=(x,d=0)=>x.toLocaleString('en-US',{maximumFractionDigits:d});
+ $('rYear').textContent='AED '+f(sales*v('r4',1e9));$('rText').textContent='That is '+f(late,1)+' late or missed enquiries a month, and about '+f(sales,1)+' extra sales a year.';}
+['r1','r2','r3','r4'].forEach(i=>$(i).addEventListener('input',roi));roi();
 $('form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button'),m=$('formMsg');b.disabled=true;m.textContent='Sending...';
  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you. We will be in touch soon.';}
  catch{m.textContent='Your message was not sent. Please try again or email info@cybercradle.de.';}
