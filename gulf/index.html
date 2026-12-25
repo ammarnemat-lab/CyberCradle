@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Assistant for Gulf Real Estate, Arabic & English | CyberCradle</title>
+<meta name="description" content="CyberCradle builds AI assistants for real estate companies in the Gulf. They answer property enquiries in Arabic and English on your website and WhatsApp, and pass serious buyers to your agents.">
+<link rel="canonical" href="https://cybercradle.de/gulf/">
+<meta name="theme-color" content="#1a1a2e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CyberCradle">
+<meta property="og:title" content="An AI assistant for Gulf real estate, in Arabic and English">
+<meta property="og:description" content="Answers property enquiries day and night, and passes serious buyers to your agents. Try the short demo.">
+<meta property="og:url" content="https://cybercradle.de/gulf/">
+<meta property="og:image" content="https://cybercradle.de/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a1a2e'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23088F8F'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Inter';font-weight:300 800;font-display:swap;src:url(../fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4;}
+@font-face{font-family:'Inter';font-weight:300 800;font-display:swap;src:url(../fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122;}
+:root{--black:#1a1a2e;--panel:#16213e;--white:#f5f5f0;--accent:#088F8F;--bright:#0abfbf;--soft:#d0d0cb;--muted:#a3a39e;--line:rgba(255,255,255,.09);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:90px;}
+body{font-family:'Inter','Segoe UI','Geeza Pro','Noto Sans Arabic',sans-serif;background:var(--black);color:var(--white);line-height:1.6;overflow-x:hidden;}
+a{color:inherit;}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem;}
+nav{position:sticky;top:0;z-index:10;background:rgba(26,26,46,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:72px;}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:.5rem;}
+.logo i{width:8px;height:8px;border-radius:50%;background:var(--accent);}
+.links{display:flex;align-items:center;gap:1.8rem;font-size:.9rem;}
+.links a:not(.btn){color:var(--muted);text-decoration:none;}
+.links a:not(.btn):hover{color:var(--white);}
+.btn{display:inline-block;padding:.85rem 1.8rem;border-radius:100px;background:var(--bright);color:#10101f;font:700 .92rem 'Inter',sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s;}
+.btn:hover{background:var(--white);}
+.btn.small{padding:.55rem 1.2rem;font-size:.85rem;}
+.btn.ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.25);}
+.btn.ghost:hover{border-color:var(--bright);color:var(--bright);}
+:focus-visible{outline:2px solid var(--bright);outline-offset:3px;}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.15;text-wrap:balance;}
+h2{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:800;margin-bottom:1rem;}
+.lead{color:var(--muted);font-size:1.05rem;max-width:620px;}
+section{padding:5.5rem 0;}
+.hero{padding:5rem 0 4.5rem;background:radial-gradient(ellipse at 80% 30%,rgba(8,143,143,.16),transparent 60%);}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.2rem);font-weight:800;max-width:900px;margin-bottom:1.4rem;}
+.hero .lead{font-size:1.15rem;margin-bottom:2.2rem;}
+.actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+/* demo */
+#demo{background:#151a33;border-block:1px solid var(--line);}
+.demo-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2rem;}
+.lang{display:flex;border:1px solid var(--line);border-radius:100px;padding:4px;background:var(--black);}
+.lang button{border:0;background:none;color:var(--muted);font:600 .9rem 'Inter','Geeza Pro',sans-serif;padding:.5rem 1.2rem;border-radius:100px;cursor:pointer;}
+.lang button[aria-pressed=true]{background:var(--accent);color:#fff;}
+.demo{display:grid;grid-template-columns:1.35fr 1fr;gap:1.5rem;align-items:stretch;}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;}
+.bar{display:flex;align-items:center;gap:.7rem;padding:1rem 1.3rem;border-bottom:1px solid var(--line);font-weight:600;font-size:.95rem;}
+.bar small{display:block;font-weight:400;color:var(--muted);font-size:.8rem;}
+.ava{width:36px;height:36px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex-shrink:0;}
+.log{height:390px;overflow-y:auto;padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;scrollbar-width:thin;scrollbar-color:var(--accent) transparent;}
+.msg{max-width:84%;padding:.75rem 1rem;border-radius:16px;font-size:.95rem;white-space:pre-line;animation:in .25s ease;}
+.msg.bot{align-self:flex-start;background:rgba(255,255,255,.07);border-end-start-radius:4px;}
+.msg.me{align-self:flex-end;background:var(--accent);color:#fff;border-end-end-radius:4px;}
+.typing{display:flex;gap:5px;padding:1rem;}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:blink 1s infinite;}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{50%{opacity:.25}}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:1rem 1.3rem;border-top:1px solid var(--line);}
+.chips button{border:1px solid rgba(10,191,191,.45);background:none;color:var(--white);border-radius:100px;padding:.55rem 1rem;font:500 .88rem 'Inter','Geeza Pro',sans-serif;cursor:pointer;text-align:start;}
+.chips button:hover:not(:disabled){background:rgba(8,143,143,.25);}
+.chips button:disabled{opacity:.4;cursor:default;}
+.fields{padding:.5rem 1.3rem;flex:1;}
+.fields div{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line);font-size:.93rem;}
+.fields div:last-child{border:0;}
+.fields dt{color:var(--muted);flex-shrink:0;}
+.fields dd{font-weight:600;text-align:end;}
+.fields dd.empty{color:#6d6d7c;font-weight:400;}
+.status{margin:0 1.3rem 1.3rem;padding:.85rem 1rem;border-radius:12px;background:rgba(255,255,255,.05);font-size:.9rem;color:var(--soft);}
+.status.hot{background:rgba(10,191,191,.16);color:var(--white);}
+.fine{font-size:.85rem;color:var(--muted);margin-top:1.2rem;}
+/* offer */
+.offer{display:grid;grid-template-columns:1fr 1.25fr;gap:4rem;}
+.offer ul{list-style:none;}
+.offer li{padding:1.3rem 0;border-bottom:1px solid var(--line);}
+.offer li:first-child{padding-top:0;}.offer li:last-child{border:0;}
+.offer h3,.steps h3{font-size:1.12rem;margin-bottom:.35rem;}
+.offer li p,.steps p{color:var(--muted);font-size:.97rem;}
+.proof{background:#151a33;border-block:1px solid var(--line);}
+.proof .wrap{display:grid;grid-template-columns:220px 1fr;gap:3.5rem;align-items:center;}
+.proof img{width:100%;height:auto;}
+.proof a{color:var(--bright);}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:2.5rem;list-style:none;counter-reset:s;}
+.steps li{counter-increment:s;border-top:2px solid var(--accent);padding-top:1.3rem;}
+.steps li::before{content:counter(s);display:block;color:var(--bright);font-weight:800;margin-bottom:.6rem;}
+.also{margin-top:3rem;color:var(--soft);max-width:760px;}
+.also a{color:var(--bright);}
+#contact{border-top:1px solid var(--line);}
+#contact .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:4rem;}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+label{font-size:.88rem;color:var(--soft);display:grid;gap:.4rem;}
+.full{grid-column:1/-1;}
+input,textarea{width:100%;padding:.85rem 1rem;background:var(--panel);border:1px solid rgba(255,255,255,.16);border-radius:10px;color:var(--white);font:400 1rem 'Inter','Geeza Pro',sans-serif;}
+textarea{min-height:120px;resize:vertical;}
+::placeholder{color:#8a8a97;}
+#formMsg{font-size:.95rem;}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.88rem;}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;}
+footer a{margin-inline-start:1.3rem;text-decoration:none;}footer a:hover{color:var(--white);}
+@media(max-width:860px){
+ .links a:not(.btn){display:none;}
+ section{padding:4rem 0;}.hero{padding:3.5rem 0;}
+ .demo,.offer,#contact .wrap,.proof .wrap,.steps{grid-template-columns:minmax(0,1fr);}
+ .offer,#contact .wrap,.proof .wrap{gap:2rem;}
+ .proof img{max-width:150px;}.log{height:360px;}
+}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr);}footer a:first-child{margin-inline-start:0;}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="../#/home"><i></i>CyberCradle</a>
+  <div class="links"><a href="#demo">Demo</a><a href="#offer">What you get</a><a href="../#/about-us">About us</a><a class="btn small" href="#contact">Let's talk</a></div>
+</div></nav>
+
+<main>
+<header class="hero"><div class="wrap">
+  <h1>Every property enquiry answered, in Arabic and English</h1>
+  <p class="lead">We build AI assistants for real estate companies in the Gulf. Yours answers buyers on your website and WhatsApp, day and night, and passes the serious ones to your agents.</p>
+  <div class="actions"><a class="btn" href="#demo">Try the demo</a><a class="btn ghost" href="#contact">Talk to us</a></div>
+</div></header>
+
+<section id="demo"><div class="wrap">
+  <div class="demo-head">
+    <div><h2>See how it works</h2><p class="lead">Ask as a buyer. On the other side, watch what your agent receives.</p></div>
+    <div class="lang" role="group" aria-label="Demo language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ar" aria-pressed="false" lang="ar">العربية</button></div>
+  </div>
+  <div class="demo" id="demoBox">
+    <div class="panel">
+      <div class="bar"><span class="ava">AI</span><span><span id="botName"></span><small id="botSub"></small></span></div>
+      <div class="log" id="log" role="log" aria-live="polite" tabindex="0" aria-label="Demo conversation"></div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="panel">
+      <div class="bar"><span><span id="leadTitle"></span><small id="leadSub"></small></span></div>
+      <dl class="fields" id="fields"></dl>
+      <p class="status" id="status"></p>
+    </div>
+  </div>
+  <p class="fine">This is a scripted sample. The company, buyer and listings are invented. Your assistant would answer from your own listings and rules.</p>
+</div></section>
+
+<section id="offer"><div class="wrap offer">
+  <div><h2>What you get</h2><p class="lead">One assistant, built around how your team already works.</p></div>
+  <ul>
+    <li><h3>Answers from your own listings</h3><p>It uses your property data and documents. When it doesn't know something, it says so and brings in a person.</p></li>
+    <li><h3>Arabic and English</h3><p>Buyers write in the language they prefer, and your agents get a clear summary.</p></li>
+    <li><h3>Website and WhatsApp</h3><p>One assistant for both, so buyers can use the channel they already like.</p></li>
+    <li><h3>Better-prepared agents</h3><p>Budget, area, timing and viewing requests are collected before your agent picks up the conversation, and can go into your CRM.</p></li>
+  </ul>
+</div></section>
+
+<section class="proof"><div class="wrap">
+  <img src="../WAZEER%20-%20Logo%20-%20Transparent%20(3).png" alt="WAZEER logo" loading="lazy">
+  <div><h2>We run our own AI assistant</h2><p class="lead">WAZEER is our app for Islamic guidance, with an AI chatbot at its centre. We designed it, built it and run it ourselves, so we know what it takes to keep an assistant accurate after launch. <a href="https://www.wazeer.app" target="_blank" rel="noopener">See WAZEER</a></p></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How we start</h2>
+  <ol class="steps">
+    <li><h3>A short call</h3><p>You show us how enquiries reach you today and where they get lost.</p></li>
+    <li><h3>A clear scope and price</h3><p>You see what we will build and what it costs before any work begins.</p></li>
+    <li><h3>Build, test, improve</h3><p>You test early versions with your own listings. After launch we keep improving it, or hand it over to your team.</p></li>
+  </ol>
+  <p class="also">Need more than an assistant? We also build websites, and help companies get found through <a href="../#/seo">SEO</a> and <a href="../#/geo">AI search visibility</a>.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div><h2>Tell us about your company</h2><p class="lead">We are based in Berlin and work remotely. This offer is for companies in the UAE, Saudi Arabia, Qatar, Oman and Bahrain. You can also write to <a href="mailto:info@cybercradle.de" style="color:var(--bright)">info@cybercradle.de</a>.</p></div>
+  <form id="form" action="https://formspree.io/f/xwvngddd" method="POST">
+    <input type="hidden" name="source" value="Gulf page">
+    <label>Name<input name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Company<input name="company" autocomplete="organization"></label>
+    <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel" placeholder="+971 ..."></label>
+    <label class="full">Message<textarea name="message" required placeholder="How do buyers contact you today?"></textarea></label>
+    <p class="fine full" style="margin:0">We use your details only to answer your request. See our <a href="../#/privacy">Privacy Policy</a>.</p>
+    <div class="full"><button class="btn" type="submit">Send message</button></div>
+    <p class="full" id="formMsg" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>&copy; 2026 CyberCradle, Berlin</span><span><a href="../#/home">Home</a><a href="../#/imprint">Imprint</a><a href="../#/privacy">Privacy</a><a href="../#/terms">Terms</a></span></div></footer>
+
+<script>
+const T={
+en:{dir:'ltr',again:'Start again',bot:'Sample Realty assistant',sub:'Website and WhatsApp',lead:'What your agent receives',leadSub:'Filled in during the chat',
+ labels:['Language','Looking for','Area','Budget','Buyer','Viewing'],empty:'Not yet',
+ wait:'Waiting for the first message',warm:'New enquiry, details being collected',hot:'Ready for an agent: viewing requested',
+ hello:'Hello, welcome to Sample Realty. What are you looking for?',
+ qs:[
+ {q:'2 bedrooms in Dubai Marina, under AED 2.5M',a:'I found 2 apartments that match:\n\n1. Two bedrooms, 1,150 sq ft, marina view, AED 2.35M\n2. Two bedrooms, 1,080 sq ft, high floor, AED 2.2M\n\nWould you like to see one of them?',f:{0:'English',1:'2-bedroom apartment',2:'Dubai Marina',3:'Up to AED 2.5M'}},
+ {q:'I live abroad. Can I buy there?',a:'Yes. Foreign buyers can own property in Dubai\'s designated freehold areas, and Dubai Marina is one of them. An agent will confirm the steps for your situation.',f:{0:'English',4:'Lives abroad'}},
+ {q:'Can I visit on Thursday afternoon?',a:'Thursday afternoon works as a request. I\'ve passed it to an agent together with your details, and they will confirm the exact time with you.',f:{0:'English',5:'Thursday afternoon'}}]},
+ar:{dir:'rtl',again:'ابدأ من جديد',bot:'مساعد شركة العقارات النموذجية',sub:'الموقع الإلكتروني وواتساب',lead:'ما يصل إلى موظف المبيعات',leadSub:'تُملأ البيانات أثناء المحادثة',
+ labels:['اللغة','المطلوب','المنطقة','الميزانية','المشتري','المعاينة'],empty:'لم يُحدد بعد',
+ wait:'في انتظار الرسالة الأولى',warm:'استفسار جديد، جارٍ جمع التفاصيل',hot:'جاهز للتحويل إلى الموظف: طلب معاينة',
+ hello:'أهلاً بك في شركة العقارات النموذجية. عمّ تبحث؟',
+ qs:[
+ {q:'شقة بغرفتي نوم في دبي مارينا بأقل من 2.5 مليون درهم',a:'وجدت شقتين تناسبان طلبك:\n\n1. غرفتا نوم، 1,150 قدمًا مربعة، إطلالة على المارينا، 2.35 مليون درهم\n2. غرفتا نوم، 1,080 قدمًا مربعة، طابق مرتفع، 2.2 مليون درهم\n\nهل ترغب في معاينة إحداهما؟',f:{0:'العربية',1:'شقة بغرفتي نوم',2:'دبي مارينا',3:'حتى 2.5 مليون درهم'}},
+ {q:'أقيم خارج الإمارات. هل يمكنني الشراء؟',a:'نعم. يمكن للمشترين الأجانب تملّك العقارات في مناطق التملك الحر المحددة في دبي، ودبي مارينا واحدة منها. سيؤكد لك الموظف الخطوات المناسبة لحالتك.',f:{0:'العربية',4:'مقيم في الخارج'}},
+ {q:'هل يمكنني المعاينة بعد ظهر الخميس؟',a:'سجّلت طلبك لبعد ظهر الخميس وأرسلته مع بياناتك إلى أحد الموظفين، وسيؤكد معك الموعد بدقة.',f:{0:'العربية',5:'بعد ظهر الخميس'}}]}
+};
+const $=id=>document.getElementById(id);let lang='en',lead={},run=0;
+function add(text,who){const d=document.createElement('div');d.className='msg '+who;d.dir='auto';d.textContent=text;$('log').append(d);$('log').scrollTop=$('log').scrollHeight;return d;}
+function drawLead(){const t=T[lang];$('fields').replaceChildren(...t.labels.map((l,i)=>{const r=document.createElement('div'),a=document.createElement('dt'),b=document.createElement('dd');a.textContent=l;b.textContent=lead[i]||t.empty;if(!lead[i])b.className='empty';r.append(a,b);return r;}));
+ const n=Object.keys(lead).length;$('status').textContent=lead[5]?t.hot:n?t.warm:t.wait;$('status').classList.toggle('hot',!!lead[5]);}
+function ask(item,btn){const id=run;[...$('chips').children].forEach(b=>b.disabled=true);btn.dataset.used=1;add(item.q,'me');
+ const y=document.createElement('div');y.className='msg bot typing';y.innerHTML='<i></i><i></i><i></i>';
+ setTimeout(()=>{if(id!==run)return;$('log').append(y);$('log').scrollTop=$('log').scrollHeight;},350);
+ setTimeout(()=>{if(id!==run)return;y.remove();add(item.a,'bot');Object.assign(lead,item.f);drawLead();[...$('chips').children].forEach(b=>b.disabled=!!b.dataset.used);if([...$('chips').children].every(b=>b.disabled)){const b=document.createElement('button');b.type='button';b.textContent=T[lang].again;b.onclick=()=>start(lang);$('chips').replaceChildren(b);}},1500);}
+function start(l){lang=l;lead={};run++;const t=T[l];$('demoBox').dir=t.dir;$('demoBox').lang=l;$('botName').textContent=t.bot;$('botSub').textContent=t.sub;$('leadTitle').textContent=t.lead;$('leadSub').textContent=t.leadSub;
+ $('log').replaceChildren();add(t.hello,'bot');drawLead();
+ $('chips').replaceChildren(...t.qs.map(q=>{const b=document.createElement('button');b.type='button';b.textContent=q.q;b.onclick=()=>{ask(q,b);};return b;}));
+ document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{start(b.dataset.lang);});
+start('en');
+$('form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button'),m=$('formMsg');b.disabled=true;m.textContent='Sending...';
+ try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you. We will be in touch soon.';}
+ catch{m.textContent='Your message was not sent. Please try again or email info@cybercradle.de.';}
+ b.disabled=false;});
+</script>
+</body>
+</html>

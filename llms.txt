@@ -12,6 +12,7 @@
 - AI Training & Workshops: hands-on AI training in Berlin, the DACH region and remotely. https://cybercradle.de/#/ai-training
 - SEO: technical audit, on-page optimisation, content and monthly improvement. https://cybercradle.de/#/seo
 - GEO (Generative Engine Optimization): making a business findable and correctly described in ChatGPT, Gemini, Perplexity and Google AI Overviews. https://cybercradle.de/#/geo
+- Gulf real estate: AI assistants in Arabic and English that answer property enquiries on websites and WhatsApp. https://cybercradle.de/gulf/
 
 ## Products built by CyberCradle
 - WAZEER: AI app for Islamic guidance with the JIBRIL chatbot. https://www.wazeer.app
