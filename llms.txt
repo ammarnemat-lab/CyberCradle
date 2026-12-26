@@ -1,6 +1,6 @@
 # CyberCradle
 
-> CyberCradle is a Berlin-based studio (sole proprietorship of Ammar Nemat, co-founded with Abdul Jalil Khan Rao) that builds AI systems for businesses and makes businesses visible in search engines and AI assistants. It works with clients across Europe.
+> CyberCradle is a competence center for AI and digital transformation in Berlin (sole proprietorship of Ammar Nemat, co-founded with Abdul Jalil Khan Rao). It supports companies with AI strategy and training, AI engineering, quality assurance for AI systems, and digital visibility in search engines and AI assistants. It works with clients across Europe and the Gulf.
 
 ## Services
 - AI Agents: AI agents that automate tasks and routine decisions inside existing workflows. https://cybercradle.de/#/ai-agents
@@ -15,7 +15,7 @@
 - Gulf real estate: AI assistants in Arabic and English that answer property enquiries on websites and WhatsApp. https://cybercradle.de/gulf/
 
 ## Products built by CyberCradle
-- WAZEER: AI app for Islamic guidance with the JIBRIL chatbot. https://www.wazeer.app
+- WAZEER: AI app for Islamic guidance with the JIBRIL assistant. https://www.wazeer.app
 - Fayol: AI tool that automates SAP project tasks and approval workflows. https://www.fayolsolutions.com/
 
 ## Contact
